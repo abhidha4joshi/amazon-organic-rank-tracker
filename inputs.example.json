@@ -1,0 +1,25 @@
+{
+  "product_url": "https://www.amazon.in/gp/product/B0HFG8XJZM?th=1",
+  "brand": "SOLARSQUARE",
+  "keywords": [
+    "Solar Panel",
+    "Solar Panel 1 KW for Home",
+    "Solar Pannel"
+  ],
+  "pin_codes": [
+    {"city": "Meerut", "pin": "250001"},
+    {"city": "Haridwar", "pin": "249401"},
+    {"city": "New Delhi", "pin": "110001"},
+    {"city": "Mumbai", "pin": "400001"},
+    {"city": "Bengaluru", "pin": "560001"}
+  ],
+  "pages_to_scan": 3,
+  "search_delay_seconds": 2.5,
+  "tracking_mode": "fresh",
+  "headless": false,
+  "spreadsheet_id": "YOUR_GOOGLE_SHEET_ID",
+  "worksheet_name": "Results",
+  "drive_folder_id": "YOUR_GOOGLE_DRIVE_FOLDER_ID",
+  "enable_sheets_sync": true,
+  "enable_drive_upload": true
+}

@@ -1,0 +1,18 @@
+# Google credentials & OAuth tokens (NEVER commit real secrets)
+credentials.json
+drive_oauth_credentials.json
+drive_token.json
+.env
+.env.*
+
+# Runtime outputs & local evidence
+test_results.json
+*.tmp
+screenshots/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
